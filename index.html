@@ -62,15 +62,15 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <div class="eb">IT 維運與系統管理 · 資訊安全管理</div>
     <h1>陳家榮｜作品集</h1>
-    <p>近年持續進修資訊安全與 ISO/IEC 27001，並把資產管理、存取控制與持續改善的觀念落實在日常維運工作。前三個作品是同一條主線：先在公司實際整理帳號與權限，再對應 ISMS 管理要求，最後把經驗做成任何組織都能使用的工具；後兩個作品則分別解決機房線路查核（RackTrace）與企業辦公文件外洩風險（FoldPDF 離線 PDF 工具）。</p>
-    <div class="thread"><b>實際落實存取控制</b>→<b>對應 ISMS 管理要求</b>→<b>做成通用工具</b></div>
+    <p>近年持續進修資訊安全與 ISO/IEC 27001，並把資產管理、存取控制與持續改善的觀念落實在日常維運工作。作品從企業實際上線的帳號治理與盤點出發，延伸出三款開源工具——ISO 27001 導入工作台（ISMS 條款對照台）、機房線路監控工具（RackTrace）與離線 PDF 辦公資安工具（FoldPDF）——並附完整 ISMS 制度與條款對照實例。</p>
+    <div class="thread"><b>實際落實存取控制</b>→<b>做成通用工具</b>→<b>對應 ISMS 治理制度</b></div>
     <nav class="hero-actions" aria-label="快速導覽與連結">
       <a class="gh" href="https://github.com/coloplay1" target="_blank" rel="noopener">GitHub：@coloplay1</a>
       <a href="#ragic">01 帳號權限系統</a>
-      <a href="#isms">02 ISMS 整合實例</a>
-      <a href="#mapper">03 ISMS 條款對照台</a>
-      <a href="#racktrace">04 RackTrace 線路圖</a>
-      <a href="#foldpdf">05 FoldPDF 離線工具</a>
+      <a href="#mapper">02 ISMS 條款對照台</a>
+      <a href="#racktrace">03 RackTrace 線路圖</a>
+      <a href="#foldpdf">04 FoldPDF 離線工具</a>
+      <a href="#isms">05 ISMS 整合實例</a>
     </nav>
   </div>
 </header>
@@ -107,25 +107,10 @@ footer a:hover{text-decoration:underline}
     </div>
   </article>
 
-  <article class="work" id="isms">
-    <figure><img src="img/isms-cover.jpg" alt="管理重點與 ISO 27001 控制措施對照表"></figure>
-    <div class="t">
-      <span class="n">02 · 流程與條款</span>
-      <h2>ISMS 與帳號權限管理整合實例</h2>
-      <p>把帳號清冊接到人員異動、權限複審與維護紀錄，並以 ISO/IEC 27001:2022 管理觀念整理設計對照，讓每項管理動作都有可查詢、可抽核的紀錄。</p>
-      <ul>
-        <li>對應附錄 A <strong>A.5.15、A.5.16、A.5.18、A.6.5、A.8.2、A.8.3</strong> 與本文 7.5、10 條管理要求</li>
-        <li>以調職情境串起「申請 → 核准 → 來源系統執行 → 清冊更新 → 覆核留存」完整生命週期</li>
-        <li>落實職責分離（覆核人不兼執行人），以 <code>F-05-01</code>～<code>F-05-03</code> 表單與批次編號互相對照</li>
-      </ul>
-      <div class="links"><a class="p" href="works/isms.html">閱讀作品</a><a href="isms-account-integration.pdf?v=20261029" download>下載 PDF</a></div>
-    </div>
-  </article>
-
   <article class="work" id="mapper">
     <figure><img src="img/mapper-cover.jpg?v=20261031" alt="ISMS 條款對照台：導入進度與下一步建議畫面"></figure>
     <div class="t">
-      <span class="n">03 · 通用工具</span>
+      <span class="n">02 · 通用工具</span>
       <h2>ISMS 條款對照台</h2>
       <p class="tagline">從工作情境到 SoA 的 ISO 27001 導入工具</p>
       <p>導入 ISMS 最常卡在不知道日常工作與條款的對應關係。此工具讓 IT 人員用實務說法找到對應控制措施，串接風險評鑑、SoA、兩階段稽核準備與年度管理審查，把分散的 Excel 變成具進度引導的導入工作台。</p>
@@ -142,7 +127,7 @@ footer a:hover{text-decoration:underline}
   <article class="work" id="racktrace">
     <figure><img src="img/racktrace-cover.jpg?v=20261107" alt="RackTrace：點選 POS 櫃台的網路埠，整條線路一路亮到 Switch 與路由器"></figure>
     <div class="t">
-      <span class="n">04 · 網路維運工具</span>
+      <span class="n">03 · 網路維運工具</span>
       <h2>RackTrace 機房線路對應圖</h2>
       <p class="tagline">點一個網路埠，就看到整條線接到哪裡</p>
       <p>解決機房改線後文件過期、故障查線耗時的痛點。RackTrace 將防火牆、Switch、配線架、光纖收容箱與資訊座數位化，點任一埠即可追蹤整條路徑；搭配 Windows 常駐服務，更能自動掃描拓樸、即時監控並定期與實際網路對帳。</p>
@@ -157,19 +142,34 @@ footer a:hover{text-decoration:underline}
   </article>
 
   <article class="work" id="foldpdf">
-    <figure><img src="img/foldpdf-cover.jpg?v=1.0.8" alt="FoldPDF：Windows 離線 PDF 編輯與雙文件並排分割檢視畫面"></figure>
+    <figure><img src="img/foldpdf-cover.jpg?v=e4bae3ba" alt="FoldPDF：Windows 離線 PDF 編輯與雙文件並排分割檢視畫面"></figure>
     <div class="t">
-      <span class="n">05 · 離線辦公資安工具</span>
+      <span class="n">04 · 離線辦公資安工具</span>
       <h2>FoldPDF 離線 PDF 編輯與批次合併工具</h2>
-      <p class="tagline">零檔案外傳的 Windows 企業辦公 PDF 桌面工具（v1.0.8）</p>
-      <p>為避免同仁將報價單、合約或含個資文件上傳免費線上 PDF 網站造成外洩，我規劃並打造完全離線的 Windows 桌面工具。免系統管理員權限即可安裝，並整合檔案總管右鍵選單與商用安全開源授權，兼顧日常效率與企業資安。</p>
+      <p class="tagline">零檔案外傳的 Windows 企業辦公 PDF 桌面工具</p>
+      <p>為避免同仁將報價單、合約或含個資文件上傳免費線上 PDF 網站造成外洩，我規劃並打造完全離線的 Windows 桌面工具。免系統管理員權限即可安裝，整合檔案總管右鍵選單與商用安全開源授權，兼顧日常效率與企業資安。</p>
       <ul>
         <li><strong>離線安全與個資清除</strong>：文件全程本機處理不外傳；內建永久塗黑、一鍵清除全部個資與隱藏 XMP 中繼資料（<code>Ctrl+D</code>）、啟動自動清理殘留暫存，批次範本永不存密碼且更新通過 SHA-256 驗證</li>
-        <li><strong>雙文件分割編輯與比對</strong>：仿 Chrome 成對分割膠囊、左右對稱焦點跟隨、單檔獨立雙頁閱讀與並排差異比對，工具面板明確標示處理文件，避免多檔作業誤改錯邊</li>
-        <li><strong>右鍵混排合併與長作業防呆</strong>：右鍵即可混排合併 PDF／圖片／Office 或整個資料夾；支援行內改字、印章簽核、離線繁中 OCR、轉灰階／黑白、免 Office 匯出 Word 與 7 步驟批次串接，長作業皆可中途安全中止不損原檔</li>
+        <li><strong>多組分割編輯與跨檔拖頁</strong>：支援同時保留多組雙文件分割頁、焦點跟隨、單檔雙頁閱讀與並排差異比對；於組織頁面可直接跨文件拖曳複製／移動頁面並支援雙檔同步復原</li>
+        <li><strong>右鍵合併、拆分與掃描修正</strong>：右鍵混排合併 PDF／圖片／Office 或整個資料夾，支援依書籤／自訂範圍直接拆分、掃描檔自動去傾斜與除黑邊雜訊、離線繁中 OCR、區域截圖與 7 步驟批次串接（長作業皆可隨時安全中止）</li>
         <li><strong>主導設計、完整手冊與 CI 驗證</strong>：本人負責需求拆解、UX 流程防呆與資安規劃，結合 AI 協作開發；提供安裝版／免安裝版、軟體內 <code>F1</code>＋線上＋書籤 PDF 三套同步手冊，並以 GitHub Actions 執行 pytest、Playwright 與 Windows 打包驗證</li>
       </ul>
-      <div class="links"><a class="p" href="https://github.com/coloplay1/PDFEditor/releases/latest" target="_blank" rel="noopener">下載最新版</a><a href="https://github.com/coloplay1/PDFEditor" target="_blank" rel="noopener">GitHub 原始碼</a><a href="https://coloplay1.github.io/PDFEditor/" target="_blank" rel="noopener">線上使用手冊</a><a href="https://github.com/coloplay1/PDFEditor/releases/latest/download/FoldPDF-Manual-zh-TW.pdf" target="_blank" rel="noopener">PDF</a></div>
+      <div class="links"><a class="p" href="https://github.com/coloplay1/PDFEditor/releases/latest" target="_blank" rel="noopener">下載最新版</a><a href="https://github.com/coloplay1/PDFEditor" target="_blank" rel="noopener">GitHub 原始碼</a><a href="https://coloplay1.github.io/PDFEditor/" target="_blank" rel="noopener">線上使用手冊</a><a href="foldpdf-manual.pdf?v=4afbf7fa" download>下載使用手冊 PDF</a></div>
+    </div>
+  </article>
+
+  <article class="work" id="isms">
+    <figure><img src="img/isms-cover.jpg" alt="管理重點與 ISO 27001 控制措施對照表"></figure>
+    <div class="t">
+      <span class="n">05 · 流程與條款</span>
+      <h2>ISMS 與帳號權限管理整合實例</h2>
+      <p>將 01 的帳號清冊進一步接到人員異動、權限複審與維護紀錄，以 ISO/IEC 27001:2022 管理觀念整理設計對照，讓每項管理動作都有可查詢、可抽核的紀錄。</p>
+      <ul>
+        <li>對應附錄 A <strong>A.5.15、A.5.16、A.5.18、A.6.5、A.8.2、A.8.3</strong> 與本文 7.5、10 條管理要求</li>
+        <li>以調職情境串起「申請 → 核准 → 來源系統執行 → 清冊更新 → 覆核留存」完整生命週期</li>
+        <li>落實職責分離（覆核人不兼執行人），以 <code>F-05-01</code>～<code>F-05-03</code> 表單與批次編號互相對照</li>
+      </ul>
+      <div class="links"><a class="p" href="works/isms.html">閱讀作品</a><a href="isms-account-integration.pdf?v=20261029" download>下載 PDF</a></div>
     </div>
   </article>
 </main>
