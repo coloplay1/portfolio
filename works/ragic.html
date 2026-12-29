@@ -14,7 +14,7 @@
 <body>
 <nav class="bar"><div class="wrap">
   <a class="back" href="../">← 作品集</a>
-  <a class="pdf" href="../ragic-account-system.pdf?v=20261224" download>下載 PDF</a>
+  <a class="pdf" href="../ragic-account-system.pdf?v=20261229" download>下載 PDF</a>
 </div></nav>
 
 <header class="hero">
@@ -24,7 +24,9 @@
     <p class="lede">以 Ragic 建立人員、帳號、群組、NAS 權限、設備與維護資源的集中管理架構。</p>
     <p class="who">陳家榮｜IT維運與系統管理</p>
     <div class="tags"><span style="background:var(--teal-d)">PORTFOLIO</span><span style="background:var(--blue)">RAGIC</span><span style="background:var(--orange)">ISO 27001 導向</span></div>
-    <p style="margin-top:28px;color:#cfdbe7;font-size:14px">核心價值</p>
+    <p style="margin-top:28px;color:#4fb3c8;font-size:14px">首次全面盤點成果</p>
+    <p style="display:flex;flex-wrap:wrap;gap:2px 28px;align-items:baseline;color:#d6e1ec"><span><b style="font-size:30px;font-weight:300;color:#4fb3c8">4</b> 個平台</span><span><b style="font-size:30px;font-weight:300;color:#4fb3c8">500+</b> 帳號</span><span><b style="font-size:30px;font-weight:300;color:#4fb3c8">900+</b> 群組關聯</span><span><b style="font-size:30px;font-weight:300;color:#4fb3c8">6</b> 類異常，均已修正</span></p>
+    <p style="margin-top:20px;color:#cfdbe7;font-size:14px">核心價值</p>
     <p style="font-size:22px;letter-spacing:.06em">可追溯 · 可交接 · 可盤點 · 可稽核</p>
     <div class="toc">
       <a href="#s2">製作事由</a><a href="#s3">關聯架構</a><a href="#s4">系統與設備</a><a href="#s5">人員彙總</a><a href="#s6">NAS 權限</a><a href="#s7">成員關聯</a><a href="#s8">Ragic 設計</a><a href="#s9">稽核應用</a><a href="#s10">擴充藍圖</a><a href="#s11">首次盤點</a><a href="ops.html" style="background:rgba(232,139,58,.35)">附件：維護手冊</a>
@@ -44,7 +46,7 @@
       <div class="card soft"><div class="k"><i>03</i><h3>交接困難</h3></div><p>系統、承載設備、維護廠商與窗口資訊分散，仰賴個人記憶。</p>
         <div class="fix"><b>對應做法</b>系統主檔串接設備、廠商與聯絡窗口，異常或交接時可直接找到負責對象。</div></div>
     </div>
-    <div class="callout" style="margin-top:20px;border-left-width:6px"><b style="color:var(--teal-d)">實際成效　</b>系統已上線，用於日常帳號管理，並已據此完成 AD 與三台 NAS 的首次全面盤點（見第 11 節）。人員到職或離職時，開啟該人員頁面即可一次看到跨 5 個系統的持有帳號、所屬群組與資料夾權限，依清單逐項處理，異動時不再遺漏。</div>
+    <div class="callout" style="margin-top:20px;border-left-width:6px"><b style="color:var(--teal-d)">實際成效　</b>系統已上線，用於日常帳號管理，並已據此完成 AD 與三台 NAS 的首次全面盤點（見第 11 節）。人員到職或離職時，開啟該人員頁面即可一次看到跨 5 個系統的持有帳號、所屬群組與資料夾權限，依清單逐項確認，降低遺漏風險。</div>
     <div class="dark" style="margin-top:20px">
       <h3>建置目標</h3>
       <ul style="grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));column-gap:28px">
@@ -105,7 +107,7 @@
     <div class="sh"><span class="n">06</span><h2>NAS 資料夾與權限規則</h2></div>
     <p class="sub">拆開「目錄是什麼」與「誰擁有什麼權限」。</p>
     <div class="grid g2" style="align-items:start">
-      <figure class="shot"><a href="img/perm.png" target="_blank" rel="noopener" title="開啟原尺寸"><img src="img/perm.png" alt="NAS 資料夾權限明細" loading="lazy"></a><figcaption>NAS 權限清冊｜單筆授權規則（路徑與帳號資訊已遮蔽）・點圖可放大</figcaption></figure>
+      <figure class="shot"><a href="img/perm.png?v=2" target="_blank" rel="noopener" title="開啟原尺寸"><img src="img/perm.png?v=2" alt="NAS 資料夾權限明細" loading="lazy"></a><figcaption>NAS 權限清冊｜單筆授權規則（路徑與帳號資訊已遮蔽）・點圖可放大</figcaption></figure>
       <div class="grid">
         <h3 style="margin:0">一條規則一筆紀錄</h3>
         <div class="scroll"><table class="kv">
@@ -243,7 +245,7 @@
       <div class="node"><b>重跑確認</b><span>差異歸零，截圖留存為稽核證據</span><code>STEP 5</code></div>
     </div>
     <div class="grid g2" style="margin-top:20px">
-      <div class="card soft"><h3>盤點發現的異常類型</h3><ul style="padding-left:18px;color:var(--muted);display:grid;gap:4px;margin-top:8px"><li>離職人員帳號未停用</li><li>停用帳號仍在特權群組</li><li>清冊與實際狀態不符</li><li>平台帳號未登錄清冊</li><li>同一帳號重複建檔</li><li>帳號連結到錯誤人員</li></ul><p style="margin-top:8px">經驗回寫到維護手冊，成為下次盤點的檢查項目。</p></div>
+      <div class="card soft"><h3>盤點發現的異常類型</h3><ul style="padding-left:18px;color:var(--muted);display:grid;gap:4px;margin-top:8px"><li>離職人員帳號未停用</li><li>停用帳號仍在特權群組</li><li>清冊與實際狀態不符</li><li>平台帳號未登錄清冊</li><li>同一帳號重複建檔</li><li>帳號連結到錯誤人員</li></ul><p style="margin-top:8px;color:var(--teal-d);font-weight:500">以上均已回平台修正並重跑確認，經驗也寫回維護手冊。</p></div>
       <div class="card soft"><h3>比對工具的防呆設計</h3><ul style="padding-left:18px;color:var(--muted);display:grid;gap:4px;margin-top:8px"><li>自動辨識檔案種類與來源主機，放錯檔案即提示</li><li>只有確定是同一人時才自動連結人員，避免誤連擴散</li><li>主要群組、套件服務帳號等平台特性不誤判為差異</li></ul></div>
     </div>
     <div class="dark" style="margin-top:20px">
